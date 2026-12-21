@@ -1,21 +1,36 @@
 Copyright (c) 2026 tts-reader authors. All rights reserved.
 
-This software (朗读器 / tts-reader) is proprietary software.
+朗读器（tts-reader）免费使用许可
 
-From version 3.2.0 onward, tts-reader is a paid product. Paid builds,
-installers, and binaries may not be copied, redistributed, sublicensed,
-sold, or otherwise transferred except as expressly permitted in writing
-by the copyright holder.
+所有版本的朗读器均可免费使用。任何个人或组织均可免费下载、安装、
+运行本软件并使用全部功能，包括文档朗读和音频导出，无需购买、订阅或激活。
+本许可明确适用于 v3.2.0，取代该版本随附的许可及界面中与免费使用相冲突的说明。
+v3.1.0 及更早版本已授予的权利不受影响。
 
-You may not:
-  - redistribute paid builds or derived installers
-  - re-release this software as a free download
-  - sell or sublicense version 3.1.0 (or earlier GitHub releases) as a
-    paid product; those historical tags remain the last free GitHub
-    releases and must not be rebranded as paid
+著作权人保留所有未明确授予的权利。自 v3.2.0 起，除为上述使用所需的复制外，
+未经著作权人书面许可，不得复制、再分发、销售、再许可或转让本软件、
+其安装包、二进制文件或由此制作的安装包。请分享官方发布页链接。
 
-Version 3.1.0 remains the last free GitHub release. Existing 3.1.0 and
-earlier git tags are retained for historical access and must not be
-deleted.
+第三方组件和可选的第三方服务适用各自的许可及服务条款。
+本软件按现状提供，不提供任何形式的担保。
+
+Free use license for 朗读器 (tts-reader)
+
+Individuals and organizations may download, install, run and use all
+features of all versions free of charge, including document reading and
+audio export. No purchase, subscription or activation is required.
+This grant expressly covers v3.2.0 and supersedes conflicting terms and
+notices shipped with that version. Rights previously granted for v3.1.0
+and earlier versions remain unchanged.
+
+All rights not expressly granted are reserved. For v3.2.0 and later,
+except for copies necessary for the permitted use above, you may not
+copy, redistribute, sell, sublicense or transfer the software, its
+installers, binaries or derived installers without prior written
+permission from the copyright holder. Please share the official release
+page link.
+
+Third-party components and optional third-party services are subject
+to their own licenses and terms.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

@@ -196,7 +196,6 @@ ipcMain.handle('get-config', () => {
 ipcMain.handle('get-app-info', () => ({
   version: app.getVersion(),
   name: '朗读器',
-  lastFreeVersion: '3.1.0',
 }))
 
 ipcMain.handle('open-privacy', () => {
